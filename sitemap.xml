@@ -1,12 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://repo.catfoodcalculator.online/</loc>
-  </url>
-  <url>
-    <loc>https://repo.catfoodcalculator.online/mixed-cat-food-calculator/</loc>
-  </url>
-  <url>
-    <loc>https://repo.catfoodcalculator.online/cat-food-portion-calculator/</loc>
-  </url>
+<url>
+<loc>https://repo.catfoodcalculator.online/</loc>
+</url>
+<url>
+<loc>https://repo.catfoodcalculator.online/mixed-cat-food-calculator/</loc>
+</url>
+<url>
+<loc>https://repo.catfoodcalculator.online/cat-food-portion-calculator/</loc>
+</url>
+<url>
+<loc>https://repo.catfoodcalculator.online/online-cat-food-calculator/</loc>
+</url>
 </urlset>
